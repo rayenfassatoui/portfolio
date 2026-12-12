@@ -10,10 +10,10 @@ import "./globals.css"
 
 const title = `${DATA.name} — Full-stack AI Engineer`
 const socialImage = {
-  url: "/portfolio-preview.jpg",
+  url: "/portfolio-homepage.jpg",
   width: 1200,
-  height: 1200,
-  alt: `${DATA.name}’s portfolio on a laptop in Sidi Bou Saïd`,
+  height: 630,
+  alt: `${DATA.name}’s portfolio homepage with an illustrated postcard of Sidi Bou Saïd`,
 }
 
 export const metadata: Metadata = {
