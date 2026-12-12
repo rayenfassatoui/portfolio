@@ -1,0 +1,14 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="13" fill="#fbf4e4"/>
+  <g fill="#102f69" transform="translate(32 32)">
+    <path id="petal" d="M0-29C-1-25-13-18 0-6 13-18 1-25 0-29ZM0-22 2-16 0-10-2-16Z" fill-rule="evenodd"/>
+    <use href="#petal" transform="rotate(45)"/>
+    <use href="#petal" transform="rotate(90)"/>
+    <use href="#petal" transform="rotate(135)"/>
+    <use href="#petal" transform="rotate(180)"/>
+    <use href="#petal" transform="rotate(225)"/>
+    <use href="#petal" transform="rotate(270)"/>
+    <use href="#petal" transform="rotate(315)"/>
+    <circle r="5" fill="#e43620"/>
+  </g>
+</svg>
