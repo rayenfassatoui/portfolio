@@ -1,6 +1,6 @@
 export const DATA = {
   name: "Rayen Fassatoui",
-  url: "https://rayenft.dev",
+  url: "https://rayen.vercel.app",
   location: "Tunis, Tunisia",
   locationLink: "https://www.google.com/maps/place/Montfleury,+Tunisia",
   description:

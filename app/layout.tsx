@@ -9,6 +9,12 @@ import "@fontsource/amiri/arabic-700.css"
 import "./globals.css"
 
 const title = `${DATA.name} — Full-stack AI Engineer`
+const socialImage = {
+  url: "/portfolio-preview.jpg",
+  width: 1200,
+  height: 1200,
+  alt: `${DATA.name}’s portfolio on a laptop in Sidi Bou Saïd`,
+}
 
 export const metadata: Metadata = {
   metadataBase: new URL(DATA.url),
@@ -21,12 +27,12 @@ export const metadata: Metadata = {
     siteName: DATA.name,
     locale: "en_US",
     type: "website",
-    images: [{ url: "/rayen.png", width: 1200, height: 630, alt: title }],
+    images: [socialImage],
   },
   twitter: {
     title,
     card: "summary_large_image",
-    images: ["/rayen.png"],
+    images: [socialImage],
     description: DATA.description,
   },
   icons: { apple: "/favicon.png" },
